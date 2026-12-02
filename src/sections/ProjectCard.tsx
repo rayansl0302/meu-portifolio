@@ -4,7 +4,7 @@ import { useRef, useState } from "react";
 import { motion, useMotionValue, useSpring, useTransform, AnimatePresence } from "framer-motion";
 import { clsx } from "clsx";
 import {
-  UtensilsCrossed, Bot, Home, Sparkles, Package, CalendarDays, ClipboardList,
+  UtensilsCrossed, Bot, Home, Sparkles, Package, CalendarDays, ClipboardList, Layout,
   Zap, Wrench, Smartphone, Brain, Globe,
   type LucideIcon,
 } from "lucide-react";
@@ -18,7 +18,7 @@ const STATUS_CONFIG = {
 };
 
 const PROJECT_ICONS: Record<string, LucideIcon> = {
-  UtensilsCrossed, Bot, Home, Sparkles, Package, CalendarDays, ClipboardList,
+  UtensilsCrossed, Bot, Home, Sparkles, Package, CalendarDays, ClipboardList, Layout,
 };
 
 const CATEGORY_ICON: Record<string, LucideIcon> = {

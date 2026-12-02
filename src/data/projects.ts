@@ -25,19 +25,44 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    id: "trazpronto",
-    title: "TrazPronto",
-    tagline: "SaaS completo de gestão para restaurantes",
+    id: "rstec",
+    title: "RSTEC",
+    tagline: "Landing pages e páginas institucionais responsivas",
     description:
-      "Plataforma multi-tenant para restaurantes com frente de caixa, controle de pedidos delivery/mesas, gestão de estoque, cálculo de CMV, relatórios analíticos e integração com pagamentos PIX via Asaas.",
+      "Desenvolvimento de landing pages e páginas institucionais responsivas, com foco em performance, SEO e experiência do usuário.",
+    challenge:
+      "Entregar páginas rápidas, bem posicionadas no SEO e com experiência consistente em diferentes dispositivos, sem abrir mão da identidade visual de cada cliente.",
+    solution:
+      "Sites e landings com HTML semântico, CSS responsivo e boas práticas de performance e SEO, priorizando carregamento rápido e conversão.",
+    tags: ["HTML5", "CSS3", "JavaScript", "SEO", "Performance", "Responsive"],
+    highlights: [
+      "Páginas institucionais e landing pages responsivas",
+      "Foco em performance e Core Web Vitals",
+      "Otimização para SEO e conversão",
+      "Experiência consistente em desktop e mobile",
+    ],
+    metrics: ["SEO", "Performance", "Responsive"],
+    gradient: "from-violet-500/20 via-purple-500/10 to-fuchsia-500/20",
+    icon: "Layout",
+    links: {},
+    featured: true,
+    category: "web",
+    status: "production",
+  },
+  {
+    id: "trazpronto",
+    title: "Traz Pronto",
+    tagline: "Sistema de delivery e gestão operacional",
+    description:
+      "Sistema de delivery para gestão de pedidos, produtos, categorias e acompanhamento operacional. Plataforma multi-tenant com frente de caixa, estoque, CMV e integração PIX via Asaas.",
     challenge:
       "Construir uma solução SaaS robusta que unificasse frente de caixa, delivery e controle financeiro, com múltiplos estabelecimentos isolados e onboarding simplificado.",
     solution:
       "Arquitetura dual-framework: landing page em React/Vite com Bootstrap para conversão rápida e sistema interno em Angular 17 com Firebase para operação em tempo real. Integração direta com a API Asaas para PIX.",
-    tags: ["Angular 17", "React", "TypeScript", "Firebase", "Vite", "Bootstrap", "RxJS", "Asaas API", "PWA"],
+    tags: ["Angular 17", "React", "TypeScript", "Firebase", "Node.js", "Vite", "Bootstrap", "Asaas API", "PWA"],
     highlights: [
       "Sistema multi-tenant com isolamento por estabelecimento",
-      "Frente de caixa com suporte a mesas e delivery",
+      "Gestão de pedidos, produtos e categorias",
       "Cálculo automático de CMV e relatórios de margem",
       "Integração PIX com geração de QR code em tempo real",
     ],
@@ -70,26 +95,26 @@ export const projects: Project[] = [
     gradient: "from-green-500/20 via-emerald-500/10 to-teal-500/20",
     icon: "Bot",
     links: {},
-    featured: true,
+    featured: false,
     category: "automation",
     status: "production",
   },
   {
     id: "alugapro",
     title: "AlugaPro",
-    tagline: "Plataforma de aluguel cross-platform (Web + iOS + Android)",
+    tagline: "Gestão de contratos de aluguel com automação",
     description:
-      "Aplicativo de aluguel completo com suporte nativo a iOS e Android via Capacitor, backend Firebase, exportação de contratos em PDF e planilhas Excel, e animações fluidas com Framer Motion.",
+      "Plataforma para gestão de contratos de aluguel de imóveis e veículos, documentação digital, autenticação e automação de processos. Suporte web e mobile via Capacitor.",
     challenge:
       "Entregar uma experiência nativa em mobile sem manter duas codebases separadas, mantendo performance aceitável para listas longas de imóveis e geração de contratos offline.",
     solution:
       "React + Vite como core web, Capacitor para bridging nativo, TanStack Query para cache otimista e sincronização offline-first, jsPDF + autotable para geração de contratos sem servidor.",
     tags: ["React", "TypeScript", "Capacitor", "Firebase", "TanStack Query", "Tailwind CSS", "Framer Motion", "jsPDF"],
     highlights: [
-      "App nativo iOS/Android a partir de uma única codebase React",
+      "Gestão de contratos de imóveis e veículos",
+      "Documentação digital e autenticação",
       "Geração de contratos PDF com assinaturas offline",
-      "Cache otimista com TanStack Query para UX instantânea",
-      "45+ dependências gerenciadas com zero conflitos",
+      "App nativo iOS/Android a partir de uma única codebase",
     ],
     metrics: ["iOS + Android", "Offline-first", "PDF generation"],
     gradient: "from-blue-500/20 via-teal-500/10 to-emerald-500/20",
@@ -120,32 +145,32 @@ export const projects: Project[] = [
     gradient: "from-emerald-500/20 via-teal-500/10 to-green-500/20",
     icon: "Sparkles",
     links: {},
-    featured: true,
+    featured: false,
     category: "ai",
     status: "production",
   },
   {
     id: "meu-estoque",
-    title: "Meu Estoque",
-    tagline: "Sistema de inventário multi-tenant com suporte offline (PWA)",
+    title: "Sistema de Estoque",
+    tagline: "Gerenciamento de estoque e movimentações",
     description:
-      "Aplicação PWA completa de controle de estoque com mapeamento de posições físicas, movimentações de entrada/saída, relatórios com exportação CSV/Excel e sistema de permissões em 4 níveis.",
+      "Aplicação web para gerenciamento de estoque, controle de movimentações, entradas e saídas de produtos. PWA multi-tenant com suporte offline, relatórios e permissões em 4 níveis.",
     challenge:
       "Garantir operação contínua em ambientes com conectividade instável (galpões/armazéns), mantendo integridade dos dados com conflito de sincronização entre sessões offline.",
     solution:
       "PWA com Service Worker para cache inteligente, Firestore com listeners de tempo real, React Hook Form para validação otimizada e sistema de permissões baseado em claims do Firebase Auth.",
     tags: ["React 19", "Firebase", "Tailwind CSS", "PWA", "TypeScript", "React Hook Form", "React Router v7"],
     highlights: [
-      "Funciona 100% offline com sync automático ao reconectar",
+      "Controle de entradas, saídas e movimentações",
+      "Funciona 100% offline com sync automático",
       "4 níveis de permissão com isolamento por tenant",
-      "Mapeamento visual de posições físicas no armazém",
       "Exportação para CSV/Excel com filtros avançados",
     ],
     metrics: ["100% offline", "Multi-tenant", "4 níveis de acesso"],
     gradient: "from-cyan-500/20 via-sky-500/10 to-blue-500/20",
     icon: "Package",
     links: {},
-    featured: false,
+    featured: true,
     category: "web",
     status: "production",
   },
@@ -211,16 +236,16 @@ export const categories: { label: string; value: ProjectCategory | "all" }[] = [
 ];
 
 export const techStack = [
-  { name: "Angular (2+)", level: 92 },
-  { name: "React / Next.js", level: 90 },
+  { name: "React / Next.js", level: 92 },
+  { name: "Angular", level: 90 },
   { name: "TypeScript", level: 90 },
-  { name: "RxJS", level: 80 },
+  { name: "Node.js", level: 88 },
+  { name: "APIs REST / GraphQL", level: 88 },
+  { name: "Express.js", level: 85 },
+  { name: "Firebase / Firestore", level: 84 },
   { name: "Vue.js", level: 78 },
-  { name: "React Native", level: 75 },
-  { name: "Tailwind CSS / SCSS", level: 88 },
-  { name: "Firebase / AWS", level: 82 },
-  { name: "API REST / GraphQL", level: 88 },
-  { name: "Figma / Adobe XD", level: 80 },
+  { name: "C# / .NET", level: 72 },
+  { name: "AWS / SQL", level: 75 },
 ];
 
 export const stats = [
@@ -233,21 +258,21 @@ export const stats = [
 export const experience = [
   {
     period: "Nov/2024 — Atual",
-    role: "Desenvolvedor Front-End",
+    role: "Desenvolvedor Full Stack",
     company: "Wiser Experience",
-    stack: ["React", "TypeScript", "React Native", "Expo", "Fluent UI", "GraphQL"],
+    stack: ["React", "TypeScript", "C#", ".NET", "React Native", "Expo", "Fluent UI", "GraphQL"],
     description:
-      "Desenvolvimento de aplicações com React e TypeScript, integração com APIs REST e GraphQL, implementação de interfaces via Figma e atuação em projetos React Native/Expo voltados à experiência do usuário.",
+      "Desenvolvimento Full Stack com React, TypeScript e C#/.NET, integração com APIs REST e GraphQL, implementação de interfaces via Figma e atuação em projetos React Native/Expo.",
     current: true,
   },
   {
-    period: "Nov/2024 — Atual",
-    role: "Desenvolvedor Front-End Freelancer",
+    period: "Nov/2024 — Nov/2026",
+    role: "Desenvolvedor Full Stack Freelancer",
     company: "Aquarela",
-    stack: ["React", "Next.js", "Vue.js", "Tailwind CSS"],
+    stack: ["React", "Next.js", "Vue.js", "Node.js", "Tailwind CSS"],
     description:
-      "Desenvolvimento de aplicações web com React, Next.js e Vue.js, construção de interfaces responsivas, componentes reutilizáveis e integrações com APIs REST.",
-    current: true,
+      "Desenvolvimento Full Stack com React, Next.js, Vue.js e Node.js, construção de interfaces responsivas, componentes reutilizáveis e integrações com APIs REST.",
+    current: false,
   },
   {
     period: "2024 — Atual",

@@ -20,7 +20,7 @@ export function Projects() {
       label="Portfólio"
       title="Projetos em destaque"
       titleGradient="destaque"
-      subtitle="Cada projeto aqui representa um desafio técnico real resolvido — não apenas código, mas soluções que geram valor."
+      subtitle="Soluções Full Stack — do front ao back — com foco em valor real, performance e arquitetura escalável."
     >
       {/* Category filters */}
       <motion.div

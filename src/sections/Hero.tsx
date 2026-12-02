@@ -6,12 +6,12 @@ import { Button } from "@/components/ui/Button";
 import { stats } from "@/data/projects";
 
 const ROLES = [
-  "Desenvolvedor Front-End",
-  "Angular Developer",
+  "Full Stack Developer",
   "React & Next.js Dev",
+  "Angular Developer",
+  "Node.js Developer",
   "TypeScript Engineer",
   "SaaS Builder",
-  "UI/UX Developer",
 ];
 
 function TypewriterText() {
@@ -129,9 +129,9 @@ export function Hero() {
             className="mt-6 max-w-2xl mx-auto text-lg text-slate-400 leading-relaxed text-balance"
           >
             Mais de{" "}
-            <span className="text-white font-medium">5 anos</span> desenvolvendo aplicações web de alto impacto.{" "}
+            <span className="text-white font-medium">5 anos</span> desenvolvendo aplicações web, APIs e produtos digitais.{" "}
             <span className="text-slate-300">
-              Angular, React, Next.js e TypeScript como stack principal — de SPAs corporativos a SaaS em produção.
+              React, Angular, Next.js, Node.js e TypeScript — do front ao back, com foco em soluções completas e escaláveis.
             </span>
           </motion.p>
 

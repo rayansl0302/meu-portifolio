@@ -42,7 +42,7 @@ export function Navbar() {
               whileHover={{ scale: 1.02 }}
             >
               <span className="gradient-text">Rayan</span>
-              <span className="text-slate-500 font-light hidden sm:inline">/ Front-End</span>
+              <span className="text-slate-500 font-light hidden sm:inline">/ Full Stack</span>
             </motion.a>
 
             {/* Desktop nav */}

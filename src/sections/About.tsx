@@ -9,11 +9,19 @@ import { Badge } from "@/components/ui/Badge";
 import { techStack, experience } from "@/data/projects";
 
 const skills = [
-  "Angular (2+)", "React", "Next.js", "Vue.js", "TypeScript", "JavaScript (ES6+)",
-  "RxJS", "React Native", "Expo", "Tailwind CSS", "SCSS / Sass",
-  "Angular Material", "Fluent UI", "Bootstrap", "API REST", "GraphQL",
-  "Axios", "Firebase", "AWS", "Figma", "Adobe XD", "Git / GitHub",
-  "Webpack", "Scrum", "Kanban", "CI/CD",
+  "Angular", "React", "Next.js", "Vue.js", "TypeScript", "JavaScript",
+  "React Native", "HTML5 / CSS3", "Arquitetura de Componentes",
+  "Node.js", "Express.js", "C# / .NET", "APIs REST", "GraphQL",
+  "Autenticação e autorização", "Integrações entre sistemas",
+  "Firebase / Firestore", "SQL", "AWS", "Git / GitHub",
+];
+
+const currently = [
+  "Desenvolvendo aplicações Full Stack com React, TypeScript e Node.js",
+  "Trabalhando com integrações, APIs REST e GraphQL",
+  "Construindo soluções SaaS e sistemas corporativos",
+  "Aprimorando arquitetura de software, escalabilidade e boas práticas",
+  "Utilizando ferramentas de IA para acelerar o desenvolvimento",
 ];
 
 const certifications = [
@@ -43,7 +51,7 @@ export function About() {
       label="Sobre mim"
       title="Quem sou eu"
       titleGradient="sou eu"
-      subtitle="Desenvolvedor front-end com foco em qualidade visual, performance e arquiteturas escaláveis."
+      subtitle="Full Stack Developer com foco em soluções completas, performance e boas práticas de arquitetura."
     >
       {/* Top grid: Photo + Bio */}
       <div className="grid lg:grid-cols-[320px_1fr] gap-10 mb-20">
@@ -72,7 +80,7 @@ export function About() {
               </div>
               <Image
                 src="/eu-ofc.png"
-                alt="Rayan Silva Lima — Desenvolvedor Front-End"
+                alt="Rayan Silva Lima — Full Stack Developer"
                 fill
                 sizes="(max-width: 1024px) 256px, 288px"
                 className="object-cover object-top relative z-10"
@@ -87,7 +95,7 @@ export function About() {
           {/* Quick info */}
           <div className="text-center space-y-1">
             <h3 className="font-bold text-white text-lg">Rayan Silva Lima</h3>
-            <p className="text-sm text-slate-400">Desenvolvedor Front-End</p>
+            <p className="text-sm text-slate-400">Full Stack Developer</p>
             <p className="text-xs text-slate-500 flex items-center justify-center gap-1">
               <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
@@ -118,6 +126,17 @@ export function About() {
               </svg>
               Email
             </a>
+            <a
+              href="https://github.com/rayansl0302"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-center gap-2 rounded-xl border border-slate-700/50 bg-slate-800/40 px-4 py-2.5 text-sm text-slate-300 hover:bg-slate-800/70 hover:border-slate-600 transition-all"
+            >
+              <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+              </svg>
+              GitHub
+            </a>
           </div>
         </motion.div>
 
@@ -131,21 +150,33 @@ export function About() {
         >
           <div>
             <p className="text-slate-300 text-lg leading-relaxed">
-              Desenvolvedor Front-End com mais de{" "}
+              Desenvolvedor Full Stack com mais de{" "}
               <span className="text-white font-medium">5 anos de experiência</span> no desenvolvimento de
-              aplicações web, sistemas corporativos, plataformas SaaS, sites institucionais e landing pages.
+              aplicações web, sistemas corporativos, plataformas SaaS, APIs e produtos digitais.
             </p>
             <p className="mt-4 text-slate-400 leading-relaxed">
-              Possuo sólida experiência com{" "}
-              <span className="text-slate-300">Angular (2+), React, Next.js, Vue.js, TypeScript</span> e JavaScript,
-              atuando desde a construção de interfaces responsivas até integrações com APIs REST e GraphQL.
-              Experiência em arquitetura de componentes reutilizáveis, boas práticas de desenvolvimento,
-              versionamento com Git e metodologias ágeis (Scrum e Kanban).
+              Experiência sólida no Front-End com{" "}
+              <span className="text-slate-300">Angular, React, Next.js e TypeScript</span>, além de atuação no
+              Back-End, principalmente com <span className="text-slate-300">Node.js</span>, APIs REST,
+              integrações e regras de negócio. Também possuo conhecimentos em C# e no ecossistema .NET.
             </p>
             <p className="mt-4 text-slate-400 leading-relaxed">
-              Foco em <span className="text-slate-300">performance, usabilidade, escalabilidade</span> e qualidade
-              visual das aplicações, trabalhando em colaboração com equipes de Produto, UX/UI e Back-End.
+              Meu foco é desenvolver soluções completas, desde interfaces modernas e responsivas até serviços
+              Back-End, integrações e estruturas escaláveis, priorizando{" "}
+              <span className="text-slate-300">qualidade de código, performance e boas práticas de arquitetura</span>.
             </p>
+          </div>
+
+          <div>
+            <h3 className="text-sm font-medium text-slate-500 uppercase tracking-wider mb-3">Atualmente</h3>
+            <div className="space-y-2">
+              {currently.map((item) => (
+                <div key={item} className="flex items-start gap-2 text-sm text-slate-400">
+                  <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0" />
+                  {item}
+                </div>
+              ))}
+            </div>
           </div>
 
           {/* Education */}

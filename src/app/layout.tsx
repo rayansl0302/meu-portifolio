@@ -15,16 +15,17 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Rayan Silva Lima — Desenvolvedor Front-End",
+  title: "Rayan Silva Lima — Full Stack Developer",
   description:
-    "Portfólio de Rayan Silva Lima, desenvolvedor front-end com 5+ anos de experiência em Angular, React, Next.js, TypeScript e Vue.js. Salvador, BA.",
+    "Portfólio de Rayan Silva Lima, Full Stack Developer com 5+ anos de experiência em React, Angular, Next.js, Node.js e TypeScript. Salvador, BA.",
   keywords: [
-    "desenvolvedor front-end",
-    "angular developer",
+    "full stack developer",
+    "desenvolvedor full stack",
     "react developer",
+    "angular developer",
+    "nodejs",
     "typescript",
     "next.js",
-    "vue.js",
     "salvador ba",
     "portfolio",
     "SaaS",
@@ -34,16 +35,16 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "pt_BR",
-    title: "Rayan Silva Lima — Desenvolvedor Front-End",
+    title: "Rayan Silva Lima — Full Stack Developer",
     description:
-      "5+ anos desenvolvendo aplicações web com Angular, React, TypeScript e Next.js.",
+      "5+ anos desenvolvendo aplicações web, APIs e produtos digitais com React, Angular, Next.js, Node.js e TypeScript.",
     siteName: "Rayan Dev",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Rayan Silva Lima — Desenvolvedor Front-End",
+    title: "Rayan Silva Lima — Full Stack Developer",
     description:
-      "5+ anos desenvolvendo aplicações web com Angular, React, TypeScript e Next.js.",
+      "5+ anos desenvolvendo aplicações web, APIs e produtos digitais com React, Angular, Next.js, Node.js e TypeScript.",
   },
   robots: { index: true, follow: true },
 };
